@@ -1,0 +1,2 @@
+inp,output,timestamp
+.gradio/flagged/inp/ae4505d036105c177e03/cheetah.jpg,"{""label"": ""nail"", ""confidences"": [{""label"": ""nail"", ""confidence"": 0.06926057487726212}, {""label"": ""screw"", ""confidence"": 0.06572911888360977}, {""label"": ""tick"", ""confidence"": 0.021171513944864273}]}",2025-10-07 23:49:06.941423
